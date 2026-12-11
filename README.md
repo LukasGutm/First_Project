@@ -1,12 +1,11 @@
 # Replication of [Paper title] by [Author(s)] ([Year])
 
-Course: Advanced Methods of Demographic Analysis, University of Vienna.
-
+### Overview
+Course: Advanced Methods of Demographic Analysis, University of Vienna
 Reference: [Full citation of the original paper]
-
 Your name: [Names]
 
-
+### Paper and Code description
 Research question and main findings: The paper examines [research question]. Its main finding is that [main result in one sentence].
 
 Data: The original study uses data from [data source], covering [countries, age, sex etc.] for the period [years]. We use [the same data / an updated version / a comparable source], downloaded from [link] on [date]. [If the data cannot be shared: The data are not included in this repository because of licence restrictions; see "How to get the data" below.]
