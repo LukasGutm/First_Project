@@ -1,10 +1,9 @@
 # Replication of [Paper title] by [Author(s)] ([Year])
 
-#########################################################################
 Course: Advanced Methods of Demographic Analysis, University of Vienna.
 Reference: [Full citation of the original paper]
 Your name: [Names]
-#########################################################################
+
 
 Research question and main findings: The paper examines [research question]. Its main finding is that [main result in one sentence].
 
