@@ -2,7 +2,9 @@
 
 ### Overview
 Course: Advanced Methods of Demographic Analysis, University of Vienna
+
 Reference: [Full citation of the original paper]
+
 Your name: [Names]
 
 ### Paper and Code description
